@@ -44,26 +44,22 @@
   <div class="section-card">
     <h2><span class="num">3.</span> Permisos Solicitados en Android y Finalidad</h2>
     <p>Para su correcto funcionamiento, FamFinance solicita los siguientes permisos en tu dispositivo:</p>
-    
-    <h3>A. Cámara (android.permission.CAMERA)</h3>
+    A. Cámara (android.permission.CAMERA)
     <p>
       <strong>Finalidad:</strong> Permite escanear el código QR de invitación familiar generado por otro miembro de tu hogar para enlazar ambos dispositivos.
       <br><em>Garantía:</em> El flujo de la cámara se analiza en tiempo real en la memoria volátil del dispositivo; ninguna fotografía ni vídeo se graba, almacena o envía a ningún servidor.
     </p>
-
-    <h3>B. Micrófono (android.permission.RECORD_AUDIO)</h3>
+    B. Micrófono (android.permission.RECORD_AUDIO)
     <p>
       <strong>Finalidad:</strong> Permite la grabación de notas de voz opcionales para describir y categorizar gastos rápidamente.
       <br><em>Garantía:</em> El audio se procesa en el dispositivo y no se comparte con servicios externos de analítica.
     </p>
-
-    <h3>C. Biometría y Huella Dactilar (USE_BIOMETRIC / USE_FINGERPRINT)</h3>
+    C. Biometría y Huella Dactilar (USE_BIOMETRIC / USE_FINGERPRINT)
     <p>
       <strong>Finalidad:</strong> Permite proteger el acceso a la app mediante el sensor biométrico del teléfono.
       <br><em>Garantía:</em> La autenticación la realiza el propio hardware seguro de Android (BiometricPrompt / KeyStore). La Aplicación nunca tiene acceso a tu huella ni a tus datos biométricos.
     </p>
-
-    <h3>D. Acceso a Internet y Facturación (INTERNET / BILLING)</h3>
+    D. Acceso a Internet y Facturación (INTERNET / BILLING)
     <p>
       <strong>Finalidad:</strong> Utilizado para la sincronización P2P directa entre móviles (WebRTC / red Nostr cifrada) y para procesar la compra opcional de la versión Pro sin anuncios a través de Google Play Billing.
     </p>
