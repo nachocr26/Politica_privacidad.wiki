@@ -2,7 +2,7 @@
 
 > **Última actualización:** Octubre de 2026  
 > **Versión oficial para Google Play Console y usuarios.**  
-> *Versión web pública alojada en:* [`politica-privacidad.html`](./politica-privacidad.html)
+> *Versión web pública alojada en:* [`Politica-privacidad.html`](./Politica-privacidad.html)
 
 ---
 
