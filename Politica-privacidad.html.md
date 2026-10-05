@@ -102,7 +102,6 @@
     </p>
     <p style="margin-top: 0.5rem;">
       📧 <strong>Correo de soporte:</strong> <span style="color: var(--accent);">nachocr26@gmail.com</span><br>
-      📦 <strong>Repositorio oficial:</strong> <a href="https://github.com/nachocr26/famfinance" target="_blank" style="color: var(--accent); text-decoration: underline;">github.com/nachocr26/famfinance</a>
     </p>
   </div>
 
